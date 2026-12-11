@@ -1,10 +1,8 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -16,10 +14,11 @@ Hashnode
 Hubski
 Instapaper
 Linktree
+Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rajce.net
 Rarible
 Realmeye
