@@ -13,8 +13,10 @@ GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -27,12 +29,12 @@ Scribd
 Shelf
 SlideShare
 Spotify
-TikTok
 Trakt
 TryHackMe
 Velomania
 Vero
 Wikipedia
+Wordnik
 YandexMusic
 authorSTREAM
 dailykos
