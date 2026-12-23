@@ -4,13 +4,11 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
-Fosstodon
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -19,6 +17,7 @@ Instapaper
 Kongregate
 Linktree
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -44,6 +43,8 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
+xHamster
