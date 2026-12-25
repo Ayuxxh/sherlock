@@ -29,6 +29,8 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Strava
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -42,5 +44,4 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
